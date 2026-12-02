@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=720&lines=hi,+i'm+christian+john.;full-stack+developer.;i+turn+phones+into+microphones.;i+make+AI+agents+do+my+chores." alt="typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=720&lines=hi,+i'm+CJ.;full-stack+developer.;i+turn+phones+into+microphones.;i+make+AI+agents+do+my+chores." alt="typing intro" />
 
 </div>
 
@@ -8,11 +8,10 @@
 
 ```rust
 let hyuse = Dev {
-    name: "Christian John Legaspi",
+    name: "CJ Legaspi",
     based_in: "Cagayan de Oro City, Philippines",
     education: "4th year BS Computer Science @ USTP",
     role: "Software Developer",
-    shipping: ["web apps people pay with", "HR and payroll", "WiFi that asks for money"],
     side_quests: ["phone-to-PC audio", "Claude Code plugins", "a second brain that writes itself"],
     thesis: "teaching a genetic algorithm to drive Brands Hatch",
     os: "CachyOS, btw",
