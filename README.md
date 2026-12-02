@@ -19,12 +19,6 @@ let hyuse = Dev {
 };
 ```
 
-### `// shipped to production`
-
-- 📡 **Parasat HD platform** — marketing site, online application, payments, and staff admin for a regional cable and internet provider
-- 🧾 **HRIS** — internal multi-tenant HR and payroll system for Philippine companies
-- 📶 **WiFi captive portal** — paid venue WiFi with SMS login, Maya payments, and MikroTik router control
-
 ### `// tech-stack`
 
 <img src="https://skillicons.dev/icons?i=ts,js,py,rust,kotlin,java,cpp,php,astro,svelte,nestjs,bun,tailwind,postgres,mysql,prisma,firebase,docker,githubactions,nginx,linux,git,bash,vitest&perline=12" alt="tech stack" />
