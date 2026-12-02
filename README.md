@@ -1,43 +1,59 @@
-# Christian John Legaspi
+<div align="center">
 
-Software developer and senior Computer Science student at USTP, Cagayan de Oro, Philippines.
-I build full-stack web apps, desktop and Android tools, and AI agent tooling.
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=720&lines=hi,+i'm+christian+john.;full-stack+developer.;i+turn+phones+into+microphones.;i+make+AI+agents+do+my+chores." alt="typing intro" />
 
-Portfolio: [hyusecs.github.io](https://hyusecs.github.io)
+</div>
 
-## What I build
+### `$ whoami`
 
-**[Border Tech](https://github.com/HyuseCS/Border-Tech)**
-Turns an Android phone into a low-latency PC microphone. Raw 48 kHz PCM over TLS into PipeWire.
-Rust + Slint desktop hub, Kotlin + Jetpack Compose Android app, and a Windows audio driver in progress.
+```rust
+let hyuse = Dev {
+    name: "Christian John Legaspi",
+    based_in: "Cagayan de Oro City, Philippines",
+    education: "4th year BS Computer Science @ USTP",
+    role: "Software Developer",
+    shipping: ["web apps people pay with", "HR and payroll", "WiFi that asks for money"],
+    side_quests: ["phone-to-PC audio", "Claude Code plugins", "a second brain that writes itself"],
+    thesis: "teaching a genetic algorithm to drive Brands Hatch",
+    os: "CachyOS, btw",
+};
+```
 
-**[Stratum](https://github.com/HyuseCS/stratum)**
-A Claude Code plugin that runs software work through sized lanes: plan, test first, build, review, commit.
-The main session plans and checks. Subagents do the work.
+### `// projects`
 
-**[Encephalon Harness](https://github.com/HyuseCS/encephalon-harness)**
-An agent harness for an LLM-maintained Obsidian wiki. Ingest, lint, and sync jobs fan out to parallel workers.
+| | project | what it does |
+|---|---|---|
+| 🎙️ | [**Border Tech**](https://github.com/HyuseCS/Border-Tech) | Turns an Android phone into a low-latency PC mic. Rust + Slint on the desktop, Kotlin + Compose on the phone, raw 48 kHz PCM over TLS. |
+| 🧱 | [**Stratum**](https://github.com/HyuseCS/stratum) | A Claude Code plugin. Sizes each change into a lane, then plans, tests first, builds, reviews, and commits with subagents. |
+| 🧠 | [**Encephalon Harness**](https://github.com/HyuseCS/encephalon-harness) | Agent harness for an LLM-maintained Obsidian wiki. Ingest, lint, and sync fan out to parallel workers. |
+| 💸 | [**Project C**](https://github.com/HyuseCS/project-c) | Kotlin Multiplatform app for students who live alone. Bills, expenses, and reminders in one place. |
+| 🏎️ | [**Thesis**](https://github.com/HyuseCS/Thesis) | Team thesis. A microsector-chained surrogate model inside a genetic algorithm to optimize sim racing laps. |
 
-**[Project C](https://github.com/HyuseCS/project-c)**
-A Kotlin Multiplatform app for students who live on their own. Bills, expenses, and reminders in one place.
+### `// shipped to production`
 
-**[Thesis](https://github.com/HyuseCS/Thesis)**
-Team thesis. A microsector-chained surrogate model inside a genetic algorithm to optimize sim racing laps at Brands Hatch.
+- 📡 **Parasat HD platform** — marketing site, online application, payments, and staff admin for a regional cable and internet provider
+- 🧾 **HRIS** — internal multi-tenant HR and payroll system for Philippine companies
+- 📶 **WiFi captive portal** — paid venue WiFi with SMS login, Maya payments, and MikroTik router control
 
-### Production work
+### `// tech-stack`
 
-- **Parasat HD web platform.** Marketing site, online application, payments, and staff admin panel for a regional cable and internet provider. Astro, Postgres, Docker.
-- **HRIS.** An internal HR and payroll system for Philippine companies. Multi-tenant, with attendance and payroll engines. Prisma, Playwright, Vitest.
-- **WiFi captive portal.** Paid venue WiFi with SMS login, Maya payments, and MikroTik router control. Bun monorepo, Drizzle, Postgres.
+<img src="https://skillicons.dev/icons?i=ts,js,py,rust,kotlin,java,cpp,php,astro,svelte,nestjs,bun,tailwind,postgres,mysql,prisma,firebase,docker,githubactions,nginx,linux,git,bash,vitest&perline=12" alt="tech stack" />
 
-## Stack
+### `// contributions`
 
-- **Languages:** TypeScript, JavaScript, Python, Rust, Kotlin, Java, C++, PHP, SQL
-- **Web:** Astro, SvelteKit, NestJS, Bun, Tailwind CSS
-- **Data:** PostgreSQL, MySQL, Prisma, Drizzle, Firebase
-- **Ops:** Docker, GitHub Actions, Nginx, Caddy, Linux
-- **Testing:** Vitest, Playwright
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=HyuseCS&theme=dark&hide_border=true&background=00000000" alt="GitHub streak" />
+</div>
 
-## Contact
+<br>
 
-legaspi.christianjohn8593@gmail.com
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HyuseCS/HyuseCS/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HyuseCS/HyuseCS/output/github-snake.svg">
+  <img alt="snake eating my contribution graph" src="https://raw.githubusercontent.com/HyuseCS/HyuseCS/output/github-snake.svg">
+</picture>
+
+### `// ping me`
+
+<a href="https://hyusecs.github.io"><img src="https://img.shields.io/badge/portfolio-hyusecs.github.io-000000?style=for-the-badge&logo=astro&logoColor=white" alt="portfolio" /></a>
+<a href="mailto:legaspi.christianjohn8593@gmail.com"><img src="https://img.shields.io/badge/email-say_hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="email" /></a>
