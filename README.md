@@ -19,16 +19,6 @@ let hyuse = Dev {
 };
 ```
 
-### `// projects`
-
-| | project | what it does |
-|---|---|---|
-| 🎙️ | [**Border Tech**](https://github.com/HyuseCS/Border-Tech) | Turns an Android phone into a low-latency PC mic. Rust + Slint on the desktop, Kotlin + Compose on the phone, raw 48 kHz PCM over TLS. |
-| 🧱 | [**Stratum**](https://github.com/HyuseCS/stratum) | A Claude Code plugin. Sizes each change into a lane, then plans, tests first, builds, reviews, and commits with subagents. |
-| 🧠 | [**Encephalon Harness**](https://github.com/HyuseCS/encephalon-harness) | Agent harness for an LLM-maintained Obsidian wiki. Ingest, lint, and sync fan out to parallel workers. |
-| 💸 | [**Project C**](https://github.com/HyuseCS/project-c) | Kotlin Multiplatform app for students who live alone. Bills, expenses, and reminders in one place. |
-| 🏎️ | [**Thesis**](https://github.com/HyuseCS/Thesis) | Team thesis. A microsector-chained surrogate model inside a genetic algorithm to optimize sim racing laps. |
-
 ### `// shipped to production`
 
 - 📡 **Parasat HD platform** — marketing site, online application, payments, and staff admin for a regional cable and internet provider
